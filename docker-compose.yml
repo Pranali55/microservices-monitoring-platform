@@ -1,0 +1,7 @@
+services:
+  monitor:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      DATABASE_URL: sqlite:///./data/monitoring.db
+    volumes: ["./data:/app/data"]
