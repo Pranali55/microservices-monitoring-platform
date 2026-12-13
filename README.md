@@ -48,7 +48,6 @@ docker compose up --build
 {"name":"Inventory API","base_url":"http://127.0.0.1:9001","health_path":"/health","expected_status":200,"timeout_seconds":3}
 ```
 
-## Notes and production hardening
-This demo probes URLs synchronously when a user triggers a check; it does not run a periodic scheduler. Uptime is calculated from stored checks, not a formal SLA window. Before production use, add authentication/RBAC, target-host allow-listing and SSRF protections, HTTPS, background scheduling, alert delivery, OpenTelemetry/Prometheus integration, PostgreSQL, migrations, retention policies and multi-instance coordination. Do not expose the dashboard publicly without access controls.
+
 
 
